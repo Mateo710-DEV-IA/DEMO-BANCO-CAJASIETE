@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Cajasiete</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <div style="
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    ">
+      <div style="
+        display: flex;
+        align-items: center;
+        background: #e3f2ee; /* gris verdoso */
+        border-radius: 16px;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+        padding: 16px 24px;
+        gap: 24px;
+      ">
+        <img 
+          src="https://www.cajasiete.com/sites/default/files/Logo-cajasiete_version-principal-03.png" 
+          alt="Logo CajaSiete"
+          style="height: 48px; width: auto; display: block;"
+        />
+        <div style="display: flex; align-items: center;">
+          <vapi-widget
+            public-key="4c881721-5f82-4669-acec-b2429057fbdd"
+            assistant-id="a035c65d-8365-42ce-ae94-19d667729e9b"
+            mode="voice"
+            theme="dark"
+            base-bg-color="#000000"
+            accent-color="#8FD400"
+            cta-button-color="#004D40"
+            cta-button-text-color="#ffffff"
+            border-radius="large"
+            size="full"
+            position="bottom-right"
+            title="AGENTE CAJASIETE"
+            start-button-text="Iniciar"
+            end-button-text="Finalizar llamada"
+            cta-title="INICIAR LLAMADA"
+            cta-subtitle="Necesitas Ayuda?"
+            chat-first-message="Hey, How can I help you today?"
+            chat-placeholder="Type your message..."
+            voice-show-transcript="true"
+            consent-required="true"
+            consent-title="Términos y condiciones"
+            consent-content="“Al hacer clic en ‘Aceptar’, y cada vez que interactúe con este agente de IA, doy mi consentimiento para la grabación, almacenamiento y el intercambio de mis comunicaciones con proveedores de servicios externos, y según lo descrito en nuestros Términos de Servicio.” ✅"
+            consent-storage-key="vapi_widget_consent"
+          ></vapi-widget>
+        </div>
+      </div>
+    </div>
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+  </body>
+</html>
